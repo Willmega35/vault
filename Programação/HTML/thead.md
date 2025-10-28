@@ -1,0 +1,33 @@
+É um elemento [[HTML]], no qual introduz a linha principal do cabeçalho na [[table|tabela]]. É utilizado junto com linha de cabeçalho( a tag [[th|<th>]])
+```HTML
+<table>
+  <thead>
+    <tr>
+      <th>Student ID</th>
+      <th>Name</th>
+      <th>Major</th>
+      <th>Credits</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>3741255</td>
+      <td>Jones, Martha</td>
+      <td>Computer Science</td>
+      <td>240</td>
+    </tr>
+    <tr>
+      <td>3971244</td>
+      <td>Nim, Victor</td>
+      <td>Russian Literature</td>
+      <td>220</td>
+    </tr>
+    <tr>
+      <td>4100332</td>
+      <td>Petrov, Alexandra</td>
+      <td>Astrophysics</td>
+      <td>260</td>
+    </tr>
+  </tbody>
+</table>
+```

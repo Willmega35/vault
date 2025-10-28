@@ -1,0 +1,1 @@
+A interface `Element` é a classes base mais geral do objeto [[document]], herda. Ele tem métodos e propriedade que é comum para todos os tipos de elementos. As clases específicas são herdam da interface [[HTMLElement]] no qual é a interface principal para elemento [[HTML]].
