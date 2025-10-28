@@ -1,0 +1,37 @@
+{
+	"nodes":[
+		{"id":"82a0bef46d3eff97","type":"text","text":"Window","x":-260,"y":-380,"width":250,"height":60},
+		{"id":"e39ce10d25220a3e","type":"text","text":"Document","x":-260,"y":-160,"width":250,"height":60},
+		{"id":"14376a678a7f1821","type":"text","text":"Element html","x":-242,"y":60,"width":162,"height":60},
+		{"id":"e81e20028725d8ce","type":"text","text":"Title","x":-1000,"y":480,"width":110,"height":60},
+		{"id":"b02ef65bc85582b8","type":"text","text":"link","x":-510,"y":480,"width":125,"height":60},
+		{"id":"e2b1d6858c050828","type":"text","text":"Style","x":-635,"y":680,"width":125,"height":60},
+		{"id":"ad902780f1094412","type":"text","text":"Body","x":300,"y":300,"width":100,"height":60},
+		{"id":"5bc27e5ed6c5a117","type":"text","text":"heard","x":-777,"y":240,"width":125,"height":60},
+		{"id":"1ae7dcfa362171ed","type":"text","text":"meta","x":-764,"y":480,"width":100,"height":60},
+		{"id":"5c94cc8376b67ff7","type":"text","text":"Main","x":286,"y":450,"width":128,"height":60},
+		{"id":"3b9f2567ee5ef83a","type":"text","text":"headear","x":80,"y":480,"width":125,"height":60},
+		{"id":"ae85434f233d16b9","type":"text","text":"Footer","x":500,"y":480,"width":110,"height":60},
+		{"id":"d7c6c8ded76cadf5","type":"text","text":"Script","x":-960,"y":680,"width":110,"height":60},
+		{"id":"12a01ac2b274127b","type":"text","text":"CSS","x":-360,"y":560,"width":101,"height":60},
+		{"id":"022516e95ebc8ee7","type":"text","text":"faveicon.icon","x":-339,"y":680,"width":161,"height":60},
+		{"id":"546d9ca045297df2","type":"text","text":"Javascript","x":-1138,"y":820,"width":138,"height":61}
+	],
+	"edges":[
+		{"id":"1ffcdb092fde47ad","fromNode":"82a0bef46d3eff97","fromSide":"bottom","toNode":"e39ce10d25220a3e","toSide":"top"},
+		{"id":"ffd5217ca7906d96","fromNode":"e39ce10d25220a3e","fromSide":"bottom","toNode":"14376a678a7f1821","toSide":"top"},
+		{"id":"16ab45ec55eae4f0","fromNode":"14376a678a7f1821","fromSide":"bottom","toNode":"5bc27e5ed6c5a117","toSide":"right"},
+		{"id":"a40f9ec3a3e3e348","fromNode":"14376a678a7f1821","fromSide":"bottom","toNode":"ad902780f1094412","toSide":"top"},
+		{"id":"7cf8d74c6b671515","fromNode":"5bc27e5ed6c5a117","fromSide":"bottom","toNode":"e81e20028725d8ce","toSide":"top"},
+		{"id":"9a2d9925569f6eb0","fromNode":"5bc27e5ed6c5a117","fromSide":"bottom","toNode":"1ae7dcfa362171ed","toSide":"top"},
+		{"id":"9f378c53ecd7e977","fromNode":"5bc27e5ed6c5a117","fromSide":"bottom","toNode":"b02ef65bc85582b8","toSide":"top"},
+		{"id":"7a56d5e7ac815307","fromNode":"5bc27e5ed6c5a117","fromSide":"bottom","toNode":"d7c6c8ded76cadf5","toSide":"top"},
+		{"id":"df441eda19bf6830","fromNode":"5bc27e5ed6c5a117","fromSide":"bottom","toNode":"e2b1d6858c050828","toSide":"top"},
+		{"id":"5d76464ff49b4343","fromNode":"ad902780f1094412","fromSide":"bottom","toNode":"5c94cc8376b67ff7","toSide":"top"},
+		{"id":"3a0cbfb2c050322e","fromNode":"ad902780f1094412","fromSide":"bottom","toNode":"3b9f2567ee5ef83a","toSide":"top"},
+		{"id":"0ff6fb2a25e7f3bc","fromNode":"ad902780f1094412","fromSide":"bottom","toNode":"ae85434f233d16b9","toSide":"top"},
+		{"id":"722246524b8df660","fromNode":"b02ef65bc85582b8","fromSide":"bottom","toNode":"12a01ac2b274127b","toSide":"left","toEnd":"none"},
+		{"id":"401fbc43309ad02e","fromNode":"b02ef65bc85582b8","fromSide":"bottom","toNode":"022516e95ebc8ee7","toSide":"left","toEnd":"none"},
+		{"id":"9da2b7f153796c24","fromNode":"d7c6c8ded76cadf5","fromSide":"bottom","toNode":"546d9ca045297df2","toSide":"right","toEnd":"none"}
+	]
+}

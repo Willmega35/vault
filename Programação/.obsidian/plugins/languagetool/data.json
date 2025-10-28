@@ -1,0 +1,19 @@
+{
+  "serverUrl": "https://api.languagetool.org",
+  "autoCheckDelay": 3000,
+  "shouldAutoCheck": true,
+  "languageVariety": {
+    "en": "en-US",
+    "de": "de-DE",
+    "pt": "pt-BR",
+    "ca": "ca-ES"
+  },
+  "dictionary": [
+    "new",
+    "submit"
+  ],
+  "syncDictionary": false,
+  "remoteDictionary": [],
+  "pickyMode": false,
+  "disabledRules": "UNLIKELY_OPENING_PUNCTUATION,BRASILEIRISMO_CONTROLO_CONTROLE,PT_BARBARISMS_REPLACE_EMAIL,BARBARISMS_PT_PT_V3,GENERAL_NUMBER_AGREEMENT_ERRORS"
+}
